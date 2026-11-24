@@ -1,0 +1,21 @@
+$main-colour: #349800;
+$text-size: 18px;
+
+h1 {
+  color: $main-colour;
+}
+
+p {
+  font-size: $text-size;
+}
+
+nav {
+  background: black;
+}
+nav a {
+  color: white;
+}
+nav a:hover {
+  color: yellow;
+}
+
