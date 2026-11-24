@@ -11,11 +11,32 @@ p {
 
 nav {
   background: black;
+
+  a {
+    color: white;
+
+    &:hover {
+      color: yellow;
+    }
+  }
 }
-nav a {
-  color: white;
+@mixin centre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-nav a:hover {
-  color: yellow;
+
+.box {
+  @include centre;
+height: 200px;
 }
+@mixin rounded($size) {
+  border-radius: $size;
+}
+
+.button {
+  @include rounded(10px);
+}
+
+
 
