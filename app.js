@@ -114,6 +114,11 @@ app.get('/checkout', (req, res) => {
 app.get('/api/products', (req, res) => {
   res.json(products);
 });
+app.use(express.static('public', {
+  maxAge: '1y',      // Cache-Control: public, max-age=31536000
+  immutable: true    // tells the browser not to revalidate, even on reload
+}));
+
 
 
 
