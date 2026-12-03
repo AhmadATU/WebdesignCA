@@ -1,83 +1,254 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
-    "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 14.5,
-    "image": "https://placehold.co/400x400/6f4e37/ffffff?text=Morning+Blend",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "name": "🔧 Professional Drill",
+    "category": "Tools",
+    "description": "Heavy-duty professional drill for precision work.",
+    "price": 149.99,
+    "image": "/pictures/drill.png",
+    "alt": "Drill"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
-    "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 13.95,
-    "image": "https://placehold.co/400x400/3e2723/ffffff?text=Dark+Roast",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "name": "⚡ Power Drill Set",
+    "category": "Tools",
+    "description": "Complete power drill kit with accessories.",
+    "price": 199.99,
+    "image": "/pictures/drill2.png",
+    "alt": "Power Drill"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
-    "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "https://placehold.co/400x400/a1887f/ffffff?text=Decaf",
-    "alt": "Placeholder image for Decaf Colombian"
+    "name": "🔨 Hammer Drill",
+    "category": "Tools",
+    "description": "High-impact hammer drill for masonry and concrete.",
+    "price": 249.99,
+    "image": "/pictures/drill3.png",
+    "alt": "Hammer Drill"
   },
   {
     "id": "4",
-    "name": "Ethiopian Single Origin",
-    "category": "Coffee",
-    "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
-    "image": "https://placehold.co/400x400/d7ccc8/333333?text=Ethiopian",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "name": "🛠️ Hand Tool Set",
+    "category": "Tools",
+    "description": "Essential hand tool kit for every job site.",
+    "price": 89.99,
+    "image": "/pictures/drill4.png",
+    "alt": "Hand Tools"
   },
   {
     "id": "5",
-    "name": "Ceramic Pour-Over",
-    "category": "Brewing",
-    "description": "Hand-glazed dripper that brews one perfect cup at a time.",
-    "price": 24.0,
-    "image": "https://placehold.co/400x400/e0e0e0/333333?text=Pour-Over",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "name": "💪 Impact Drill",
+    "category": "Tools",
+    "description": "High-torque impact drill for demanding fastening.",
+    "price": 299.99,
+    "image": "/pictures/cordlessDrill5.jpg",
+    "alt": "Impact Drill"
   },
   {
     "id": "6",
-    "name": "Glass Cafetière",
-    "category": "Brewing",
-    "description": "Classic 8-cup French press with a stainless steel filter.",
-    "price": 29.99,
-    "image": "https://placehold.co/400x400/e0f7fa/333333?text=Cafetiere",
-    "alt": "Placeholder image for Glass Cafetière"
+    "name": "🪚 Circular Saw",
+    "category": "Tools",
+    "description": "Precision circular saw for fast, straight cuts.",
+    "price": 179.99,
+    "image": "/pictures/circularSaw6.webp",
+    "alt": "Circular Saw"
   },
   {
     "id": "7",
-    "name": "Hand Coffee Grinder",
-    "category": "Brewing",
-    "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
-    "image": "https://placehold.co/400x400/424242/ffffff?text=Grinder",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "name": "⚙️ Angle Grinder",
+    "category": "Tools",
+    "description": "Durable angle grinder for cutting and grinding metal.",
+    "price": 349.99,
+    "image": "/pictures/angle8Grinder.jpg",
+    "alt": "Angle Grinder"
   },
   {
     "id": "8",
-    "name": "Gooseneck Kettle",
-    "category": "Brewing",
-    "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
-    "image": "https://placehold.co/400x400/b0bec5/333333?text=Kettle",
-    "alt": "Placeholder image for Gooseneck Kettle"
+    "name": "✨ Orbital Sander",
+    "category": "Tools",
+    "description": "Smooth finishing orbital sander for wood and surfaces.",
+    "price": 149.99,
+    "image": "/pictures/OrbitalSander9.webp",
+    "alt": "Orbital Sander"
   },
   {
     "id": "9",
-    "name": "Travel Mug",
-    "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
-    "image": "https://placehold.co/400x400/ffcc80/333333?text=Travel+Mug",
-    "alt": "Placeholder image for Travel Mug"
+    "name": "📐 Jigsaw",
+    "category": "Tools",
+    "description": "Versatile jigsaw for curved and intricate cuts.",
+    "price": 199.99,
+    "image": "/pictures/jigsaw.webp",
+    "alt": "Jigsaw"
+  },
+  {
+    "id": "10",
+    "name": "🔪 Reciprocating Saw",
+    "category": "Tools",
+    "description": "Heavy-duty demolition reciprocating saw.",
+    "price": 249.99,
+    "image": "/pictures/ReciprocatingSaw10.jpg",
+    "alt": "Reciprocating Saw"
+  },
+  {
+    "id": "11",
+    "name": "🔩 Impact Driver",
+    "category": "Tools",
+    "description": "Compact cordless impact driver for fast screw driving.",
+    "price": 89.99,
+    "image": "/pictures/impactDriver11.jpg",
+    "alt": "Impact Driver"
+  },
+  {
+    "id": "12",
+    "name": "🪵 Miter Saw",
+    "category": "Tools",
+    "description": "Compound miter saw for accurate angled cuts.",
+    "price": 299.99,
+    "image": "/pictures/MiterSaw12.webp",
+    "alt": "Miter Saw"
+  },
+  {
+    "id": "13",
+    "name": "🔥 Heat Gun",
+    "category": "Tools",
+    "description": "Variable temperature industrial heat gun.",
+    "price": 179.99,
+    "image": "/pictures/heatGun.webp",
+    "alt": "Heat Gun"
+  },
+  {
+    "id": "14",
+    "name": "🔄 Rotary Hammer",
+    "category": "Tools",
+    "description": "Heavy-duty rotary hammer drill for tough concrete.",
+    "price": 349.99,
+    "image": "/pictures/drill2.png",
+    "alt": "Rotary Hammer"
+  },
+  {
+    "id": "15",
+    "name": "🦾 Excavator 320D",
+    "category": "Machinery",
+    "description": "Heavy-duty hydraulic excavator for large earthmoving.",
+    "price": 89999,
+    "image": "/pictures/excavator.avif",
+    "alt": "Excavator"
+  },
+  {
+    "id": "16",
+    "name": "🏗️ Tower Crane",
+    "category": "Machinery",
+    "description": "High-capacity tower crane for multi-story construction.",
+    "price": 149999,
+    "image": "/pictures/crane.webp",
+    "alt": "Crane"
+  },
+  {
+    "id": "17",
+    "name": "🚜 Agricultural Tractor",
+    "category": "Machinery",
+    "description": "All-terrain utility tractor for heavy hauling.",
+    "price": 59999,
+    "image": "/pictures/Tractor.jpg",
+    "alt": "Tractor"
+  },
+  {
+    "id": "18",
+    "name": "⛰️ Bulldozer D9",
+    "category": "Machinery",
+    "description": "High-horsepower crawler bulldozer for grading and clearing.",
+    "price": 199999,
+    "image": "/pictures/bulldozer.jpg",
+    "alt": "Bulldozer"
+  },
+  {
+    "id": "19",
+    "name": "⚙️ Industrial Lathe",
+    "category": "Machinery",
+    "description": "Precision metalworking industrial lathe.",
+    "price": 24999,
+    "image": "/pictures/Lathe.jpg",
+    "alt": "Lathe Machine"
+  },
+  {
+    "id": "20",
+    "name": "🔧 Milling Machine",
+    "category": "Machinery",
+    "description": "Heavy-duty vertical milling machine for fabrication.",
+    "price": 34999,
+    "image": "/pictures/millingMachine.jpg",
+    "alt": "Milling Machine"
+  },
+  {
+    "id": "21",
+    "name": "📦 Forklift Truck",
+    "category": "Machinery",
+    "description": "Counterbalance forklift truck for warehouse and site logistics.",
+    "price": 29999,
+    "image": "/pictures/forklift.webp",
+    "alt": "Forklift"
+  },
+  {
+    "id": "22",
+    "name": "🤖 Industrial Robot Arm",
+    "category": "Machinery",
+    "description": "Automated multi-axis industrial robotic arm.",
+    "price": 74999,
+    "image": "/pictures/armrobot.webp",
+    "alt": "Robotic Arm"
+  },
+  {
+    "id": "23",
+    "name": "🔄 Backhoe Loader",
+    "category": "Machinery",
+    "description": "Versatile backhoe loader for digging and loading.",
+    "price": 79999,
+    "image": "/pictures/backhoeLoader.jpg",
+    "alt": "Backhoe Loader"
+  },
+  {
+    "id": "24",
+    "name": "🧱 Concrete Mixer Truck",
+    "category": "Machinery",
+    "description": "High-capacity transit concrete mixer truck.",
+    "price": 69999,
+    "image": "/pictures/concreteMixerTruck.jpg",
+    "alt": "Concrete Mixer Truck"
+  },
+  {
+    "id": "25",
+    "name": "🛣️ Road Roller",
+    "category": "Machinery",
+    "description": "Vibratory asphalt and soil compactor road roller.",
+    "price": 54999,
+    "image": "/pictures/RoadRoller.jpg",
+    "alt": "Road Roller"
+  },
+  {
+    "id": "26",
+    "name": "🌾 Combine Harvester",
+    "category": "Machinery",
+    "description": "High-efficiency combine harvester.",
+    "price": 159999,
+    "image": "/pictures/combineHarvester.jpg",
+    "alt": "Combine Harvester"
+  },
+  {
+    "id": "27",
+    "name": "🏗️ Telehandler",
+    "category": "Machinery",
+    "description": "Telescopic handler for high-reach material placement.",
+    "price": 89999,
+    "image": "/pictures/Telehandler.jpg",
+    "alt": "Telehandler"
+  },
+  {
+    "id": "28",
+    "name": "🌲 Wood Chipper",
+    "category": "Machinery",
+    "description": "Commercial-grade towable wood chipper.",
+    "price": 19999,
+    "image": "/pictures/WoodChipper.webp",
+    "alt": "Wood Chipper"
   }
 ]
