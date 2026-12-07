@@ -9,5 +9,19 @@
         {{> _footer}}
         {{!-- loaded on every page so the cart count in the nav is always up to date --}}
         <script src="/js/cart.js"></script>
+
+        <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const button = document.querySelector(".menu-toggle");
+            const nav = document.querySelector("nav");
+
+            // Check if the button exists before adding the listener
+            if (button && nav) {
+                button.addEventListener("click", () => {
+                    nav.classList.toggle("show");
+                });
+            }
+        });
+    </script>
     </body>
 </html>

@@ -1,33 +1,131 @@
 html,
 body {
-    width: 90%;
     margin: 0 auto;
     padding: 0px;
 }
 
-nav ul {
-    list-style: none;
-    padding-left: 0;
+/* Header & Nav Common */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
-nav li {
-    display: inline;
+header {
+    background: linear-gradient(135deg, rgb(27, 101, 153) 0%, rgb(137, 165, 217) 100%);
+    padding: 10px;
+}
 
+nav h1 {
+    color: rgb(10, 6, 6);
+    text-align: left;
+}
+
+nav {
+    display: none;
+    padding: 5px;
+    background: linear-gradient(135deg, rgb(2, 8, 88) 0%, rgb(6, 9, 153) 90%);
+}
+
+nav ul {
+    text-align: center;
+    font-size: 1.2em;
+}
+
+nav ul li {
+    list-style-type: none;
+    background: linear-gradient(135deg, rgb(56, 62, 153) 0%, rgb(43, 47, 255) 90%);
+    display: inline;
+    padding: 15px;
+    margin: 5px;
+    border: 2px solid rgba(0, 0, 0, 0.651);
+    border-radius: 10px;
+}
+
+nav ul li:hover {
+    background-color: rgb(15, 71, 123);
 }
 
 .active {
-    color: white;
-    background-color: green;
-    padding: 0.5em;
+    border: dotted;
 }
 
-nav ul li a:hover {
-    color: white;
-    background-color: rgb(100, 0, 27);
+nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
 }
 
-p{
-    color: blue;
+.logo {
+    padding: 0px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+    background: none;
+    border: none;
+    color: rgb(2, 1, 1);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+nav.show {
+    display: block;
+    background-color: #1a1a4d;
+    width: 100%;
+}
+
+nav.show ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+nav.show ul li {
+    display: block;
+    background: none;
+    border: none;
+    border-radius: 0;
+    border-top: 1px solid #555;
+    margin: 0;
+    padding: 0;
+}
+
+nav.show ul li a {
+    display: block;
+    padding: 0.5rem;
+    color: white;
+    text-decoration: none;
+}
+
+nav.show ul li a:hover {
+    background-color: #5f5cf7;
+}
+
+/* Desktop Navigation */
+@media (min-width: 768px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    nav {
+        display: block;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 1rem;
+    }
+
+    nav li {
+        border: none;
+    }
+
+    nav a {
+        padding: 0;
+    }
 }
 .product-grid {
   display: grid;
