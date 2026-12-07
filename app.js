@@ -105,6 +105,12 @@ app.get('/checkout', (req, res) => {
   const head = { title: 'Checkout' };
   res.render('checkout', { state, head });
 });
+app.get('/about', (req, res) => {
+  const state = { about: true };
+  const head = { title: 'About - Tool Hub Pro' };
+  res.render('about', { state, head });
+  console.log('about');
+});
 
 
 // sends the product list as JSON so cart.js can look up
