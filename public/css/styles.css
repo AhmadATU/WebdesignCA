@@ -17,7 +17,7 @@ header {
 }
 
 nav h1 {
-    color: rgb(10, 6, 6);
+    color: rgb(255, 255, 255);
     text-align: left;
 }
 
@@ -170,6 +170,59 @@ nav.show ul li a:hover {
 
 .product-card button:hover {
   background: rgb(100, 0, 27);
+}
+
+/* Sticky Footer Page Wrapper */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Common Footer */
+footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 20px 15px;
+    color: white;
+    text-align: center;
+    background: linear-gradient(135deg, rgb(2, 8, 88) 0%, rgb(6, 9, 153) 90%);
+}
+
+.footer.nav {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer.nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+footer a {
+    color: rgb(132, 181, 231);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+footer p {
+    color: white;
+    margin: 0;
+    font-size: 0.9rem;
 }
 
 
