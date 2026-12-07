@@ -42,12 +42,15 @@ nav ul li {
     border-radius: 10px;
 }
 
-nav ul li:hover {
+nav ul li a:hover {
     background-color: rgb(15, 71, 123);
 }
 
 .active {
-    border: dotted;
+  
+    border-radius: 20px;
+    background-color:rgb(88, 102, 163);
+    padding:.5em
 }
 
 nav ul li a {
