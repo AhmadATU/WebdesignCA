@@ -12,7 +12,7 @@ body {
 }
 
 header {
-    background: linear-gradient(135deg, rgb(27, 101, 153) 0%, rgb(137, 165, 217) 100%);
+    background: linear-gradient(135deg, #334155 0%, #64748b 100%);
     padding: 10px;
 }
 
@@ -24,7 +24,7 @@ nav h1 {
 nav {
     display: none;
     padding: 5px;
-    background: linear-gradient(135deg, rgb(2, 8, 88) 0%, rgb(6, 9, 153) 90%);
+    background: linear-gradient(135deg, #1e293b 0%, #334155 90%);
 }
 
 nav ul {
@@ -34,7 +34,7 @@ nav ul {
 
 nav ul li {
     list-style-type: none;
-    background: linear-gradient(135deg, rgb(56, 62, 153) 0%, rgb(43, 47, 255) 90%);
+    background: linear-gradient(135deg, #334155 0%, #64748b 100%);
     display: inline;
     padding: 15px;
     margin: 5px;
@@ -43,13 +43,13 @@ nav ul li {
 }
 
 nav ul li a:hover {
-    background-color: rgb(15, 71, 123);
+    background-color: rgb(15, 74, 123);
 }
 
 .active {
   
-    border-radius: 20px;
-    background-color:rgb(88, 102, 163);
+    border-radius: 10px;
+    background-color:rgb(161, 176, 245);
     padding:.5em
 }
 
@@ -190,7 +190,7 @@ footer {
     padding: 20px 15px;
     color: white;
     text-align: center;
-    background: linear-gradient(135deg, rgb(2, 8, 88) 0%, rgb(6, 9, 153) 90%);
+   background: linear-gradient(135deg, #1e293b 0%, #334155 90%);
 }
 
 .footer.nav {
@@ -227,7 +227,7 @@ footer p {
 
 /* About hero section for every page */
 .about-hero {
-    background: linear-gradient(135deg, rgb(2, 8, 88) 0%, rgb(6, 9, 153) 100%);
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
     color: white;
     text-align: center;
     padding: 60px 20px;
@@ -344,15 +344,7 @@ article.card [data-cart-message] {
 
 
 /* About Page Layout */
-.about-layout,
-.about-media {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 30px;
-    width: min(90%, 1200px);
-    margin: 30px auto;
-}
+
 
 #content {
     flex: 1 1 60%;
@@ -379,50 +371,6 @@ article.card [data-cart-message] {
     margin-bottom: 20px;
 }
 
-aside {
-    flex: 1 1 32%;
-    background: white;
-    border: 2px solid rgb(215, 215, 215);
-    border-radius: 20px;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-    padding: 20px;
-}
-
-aside h3,
-.videoContent h3,
-.mapContent h3 {
-    color: rgb(2, 8, 88);
-    margin-top: 0;
-    margin-bottom: 15px;
-}
-
-aside ol,
-aside ul {
-    padding-left: 20px;
-    margin-bottom: 20px;
-}
-
-aside li {
-    margin-bottom: 10px;
-}
-
-aside table {
-    border-collapse: collapse;
-    width: 100%;
-}
-
-aside th,
-aside td {
-    border: 1px solid rgb(5, 0, 55);
-    padding: 6px 8px;
-    text-align: left;
-}
-
-aside th {
-    background-color: rgb(2, 8, 88);
-    color: white;
-}
-
 .videoContent,
 .mapContent {
     flex: 1 1 48%;
@@ -441,14 +389,7 @@ aside th {
     display: block;
 }
 
-@media (max-width: 900px) {
-    #content,
-    aside,
-    .videoContent,
-    .mapContent {
-        flex: 1 1 100%;
-    }
-}
+
 
 
 
