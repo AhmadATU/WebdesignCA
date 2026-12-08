@@ -77,7 +77,7 @@
     "category": "Tools",
     "description": "Versatile jigsaw for curved and intricate cuts.",
     "price": 199.99,
-    "image": "/pictures/jigsaw.webp",
+    "image": "/pictures/jigsaw1.jpg",
     "alt": "Jigsaw"
   },
   {
@@ -86,7 +86,7 @@
     "category": "Tools",
     "description": "Heavy-duty demolition reciprocating saw.",
     "price": 249.99,
-    "image": "/pictures/ReciprocatingSaw10.jpg",
+    "image": "/pictures/Reciprocatingsaw.jpg",
     "alt": "Reciprocating Saw"
   },
   {
@@ -95,7 +95,7 @@
     "category": "Tools",
     "description": "Compact cordless impact driver for fast screw driving.",
     "price": 89.99,
-    "image": "/pictures/impactDriver11.jpg",
+    "image": "/pictures/impact.jpg",
     "alt": "Impact Driver"
   },
   {
@@ -104,7 +104,7 @@
     "category": "Tools",
     "description": "Compound miter saw for accurate angled cuts.",
     "price": 299.99,
-    "image": "/pictures/MiterSaw12.webp",
+    "image": "/pictures/MiterSaw.jpg",
     "alt": "Miter Saw"
   },
   {
@@ -113,7 +113,7 @@
     "category": "Tools",
     "description": "Variable temperature industrial heat gun.",
     "price": 179.99,
-    "image": "/pictures/heatGun.webp",
+    "image": "/pictures/heatGun.jpg",
     "alt": "Heat Gun"
   },
   {
@@ -122,7 +122,7 @@
     "category": "Tools",
     "description": "Heavy-duty rotary hammer drill for tough concrete.",
     "price": 349.99,
-    "image": "/pictures/drill2.png",
+    "image": "/pictures/RotaryHammer.jpg",
     "alt": "Rotary Hammer"
   },
   {
@@ -131,7 +131,7 @@
     "category": "Machinery",
     "description": "Heavy-duty hydraulic excavator for large earthmoving.",
     "price": 89.99,
-    "image": "/pictures/excavator.avif",
+    "image": "/pictures/Excavator.jpg",
     "alt": "Excavator"
   },
   {
@@ -140,7 +140,7 @@
     "category": "Machinery",
     "description": "High-capacity tower crane for multi-story construction.",
     "price": 149.99,
-    "image": "/pictures/crane.webp",
+    "image": "/pictures/TowerCrane.jpg",
     "alt": "Crane"
   },
   {
