@@ -5,7 +5,7 @@
     "category": "Tools",
     "description": "Heavy-duty professional drill for precision work.",
     "price": 149.99,
-    "image": "/pictures/drill.png",
+    "image": "/pictures/HandDrill.jpg",
     "alt": "Drill"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Tools",
     "description": "Complete power drill kit with accessories.",
     "price": 199.99,
-    "image": "/pictures/drill2.png",
+    "image": "/pictures/Power Drill Set.jpg",
     "alt": "Power Drill"
   },
   {
@@ -23,7 +23,7 @@
     "category": "Tools",
     "description": "High-impact hammer drill for masonry and concrete.",
     "price": 249.99,
-    "image": "/pictures/drill3.png",
+    "image": "/pictures/Hammer Drill.jpg",
     "alt": "Hammer Drill"
   },
   {
@@ -32,44 +32,44 @@
     "category": "Tools",
     "description": "Essential hand tool kit for every job site.",
     "price": 89.99,
-    "image": "/pictures/drill4.png",
+    "image": "/pictures/HandToolSet.jpg",
     "alt": "Hand Tools"
   },
   {
     "id": "5",
-    "name": "Impact Drill",
+    "name": "Circle Saw",
     "category": "Tools",
     "description": "High-torque impact drill for demanding fastening.",
     "price": 299.99,
-    "image": "/pictures/cordlessDrill5.jpg",
+    "image": "/pictures/CircularSaw.jpg",
     "alt": "Impact Drill"
   },
   {
     "id": "6",
-    "name": "Circular Saw",
+    "name": "Angle Grinder",
     "category": "Tools",
     "description": "Precision circular saw for fast, straight cuts.",
     "price": 179.99,
-    "image": "/pictures/circularSaw6.webp",
+    "image": "/pictures/AngleGrinder.jpg",
     "alt": "Circular Saw"
   },
   {
     "id": "7",
-    "name": "Angle Grinder",
+    "name": "Jigsaw",
     "category": "Tools",
     "description": "Durable angle grinder for cutting and grinding metal.",
     "price": 349.99,
-    "image": "/pictures/angle8Grinder.jpg",
-    "alt": "Angle Grinder"
+    "image": "/pictures/Jigsaw.jpg",
+    "alt": "Jigsaw"
   },
   {
     "id": "8",
-    "name": "Orbital Sander",
-    "category": "Tools",
-    "description": "Smooth finishing orbital sander for wood and surfaces.",
-    "price": 149.99,
-    "image": "/pictures/OrbitalSander9.webp",
-    "alt": "Orbital Sander"
+    "name": "Excavator 320D",
+    "category": "Machinery",
+    "description": "Heavy-duty hydraulic excavator for large earthmoving.",
+    "price": 89.99,
+    "image": "/pictures/Excavator320D.jpg",
+    "alt": "Excavator"
   },
   {
     "id": "9",
@@ -178,77 +178,5 @@
     "price": 349.99,
     "image": "/pictures/millingMachine.jpg",
     "alt": "Milling Machine"
-  },
-  {
-    "id": "21",
-    "name": "Forklift Truck",
-    "category": "Machinery",
-    "description": "Counterbalance forklift truck for warehouse and site logistics.",
-    "price": 299.99,
-    "image": "/pictures/forklift.webp",
-    "alt": "Forklift"
-  },
-  {
-    "id": "22",
-    "name": "Industrial Robot Arm",
-    "category": "Machinery",
-    "description": "Automated multi-axis industrial robotic arm.",
-    "price": 749.99,
-    "image": "/pictures/armrobot.webp",
-    "alt": "Robotic Arm"
-  },
-  {
-    "id": "23",
-    "name": "Backhoe Loader",
-    "category": "Machinery",
-    "description": "Versatile backhoe loader for digging and loading.",
-    "price": 799.99,
-    "image": "/pictures/backhoeLoader.jpg",
-    "alt": "Backhoe Loader"
-  },
-  {
-    "id": "24",
-    "name": "Concrete Mixer Truck",
-    "category": "Machinery",
-    "description": "High-capacity transit concrete mixer truck.",
-    "price": 699.99,
-    "image": "/pictures/concreteMixerTruck.jpg",
-    "alt": "Concrete Mixer Truck"
-  },
-  {
-    "id": "25",
-    "name": "Road Roller",
-    "category": "Machinery",
-    "description": "Vibratory asphalt and soil compactor road roller.",
-    "price": 549.99,
-    "image": "/pictures/RoadRoller.jpg",
-    "alt": "Road Roller"
-  },
-  {
-    "id": "26",
-    "name": "Combine Harvester",
-    "category": "Machinery",
-    "description": "High-efficiency combine harvester.",
-    "price": 15999.99,
-    "image": "/pictures/combineHarvester.jpg",
-    "alt": "Combine Harvester"
-  },
-  {
-    "id": "27",
-    "name": "Telehandler",
-    "category": "Machinery",
-    "description": "Telescopic handler for high-reach material placement.",
-    "price": 89999,
-    "image": "/pictures/Telehandler.jpg",
-    "alt": "Telehandler"
-  },
-  {
-    "id": "28",
-    "name": "Wood Chipper",
-    "category": "Machinery",
-    "description": "Commercial-grade towable wood chipper.",
-    "price": 19999,
-    "image": "/pictures/WoodChipper.webp",
-    "alt": "Wood Chipper"
   }
 ]
