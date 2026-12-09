@@ -42,18 +42,7 @@ app.set('views',  'views');
 app.use(express.static('public'));
 
 // home page or home route
-app.get('/', (req, res) => {
 
-  // set active for navigation
-  state={home:true}
-  // set specifics for <head>
-  head={title: "Home - Week 1"}
-  // pass object to to render in "index"
-  res.render('index', {state, head});
-  // send this to terminal where node app is running
-  console.log('home')
-
-});
 
 // contact route
 app.get('/contact', (req, res) => {
@@ -125,9 +114,14 @@ app.use(express.static('public', {
   immutable: true    // tells the browser not to revalidate, even on reload
 }));
 
-
-
-
+// home page route products
+app.get('/', (req, res) => {
+  const state = { home: true };
+  const head = { title: 'Home' };
+  const featured = products.slice(0, 7);
+  const mostSelling = products.slice(7, 12);
+  res.render('index', { state, head, featured, mostSelling });
+});
 // Start the server
 // this code will give an error if the port is already in use,
 //  for example if you have another terminal running the app

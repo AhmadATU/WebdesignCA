@@ -4,7 +4,36 @@
     <h2>🔧 Premium Construction Tools</h2>
     <p>Professional grade equipment for every job</p>
 </section>
+<div id="content">
+        <h3>Featured Products</h3>
+    </div>
+    <div class="product-grid">
+        {{#each featured}}
+            <article class="product-card">
+                <img src="{{image}}" alt="{{alt}}" loading="lazy">
+                <h3>{{name}}</h3>
+                <p class="price">{{euro price}}</p>
+                <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
+                <a href="/product/{{id}}">View</a>
+                <p data-cart-message aria-live="polite"></p>
+            </article>
+        {{/each}}
+    </div>
 
-    <h1>Home Page</h1>
-    <p>Welcome to the home page of our application!</p>
+    <div id="content">
+        <h3>Most Selling Products</h3>
+    </div>
+    <div class="product-grid">
+        {{#each mostSelling}}
+            <article class="product-card">
+                <img src="{{image}}" alt="{{alt}}" loading="lazy">
+                <h3>{{name}}</h3>
+                <p class="price">{{euro price}}</p>
+                <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
+                <a href="/product/{{id}}">View</a>
+                <p data-cart-message aria-live="polite"></p>
+            </article>
+        {{/each}}
+    </div>
+    
 </main>
