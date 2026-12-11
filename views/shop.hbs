@@ -1,19 +1,27 @@
 <main>
-  <section class="about-hero">
-    <h2>Premium Construction Tools</h2>
-    <p>Professional grade equipment for every job</p>
-</section>
-  <div class="product-grid">
-    {{#each products}}
-      <article class="product-card">
-        <img src="{{image}}" alt="{{alt}}" width="300">
-        <h2>{{name}}</h2>
-        <p class="category">Category: {{category}}</p>
-        <p class="price">Price: {{euro price}}</p>
-        <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
-        <a href="/product/{{id}}">View</a>
-        <p data-cart-message aria-live="polite"></p>
-      </article>
-    {{/each}}
-  </div>
+    <section class="about-hero">
+        <h2>Premium Construction Tools</h2>
+        <p>Professional grade equipment for every job</p>
+    </section>
+    <div class="product-grid">
+        {{#each products}}
+            <article class="product-card">
+                <picture>
+                    <img src="{{image}}"
+                         srcset="{{image}} 300w, {{image}} 600w"
+                         sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 300px"
+                         alt="{{alt}}"
+                         width="300"
+                         height="300"
+                         loading="lazy">
+                </picture>
+                <h2>{{name}}</h2>
+                <p class="category">Category: {{category}}</p>
+                <p class="price">Price: {{euro price}}</p>
+                <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
+                <a href="/product/{{id}}">View</a>
+                <p data-cart-message aria-live="polite"></p>
+            </article>
+        {{/each}}
+    </div>
 </main>

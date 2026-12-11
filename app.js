@@ -1,5 +1,6 @@
 // load express
 const express = require('express');
+const compression = require('compression');
 // load handlebars
 const exphbs = require('express-handlebars');
 
@@ -88,9 +89,9 @@ app.get('/cart', (req, res) => {
   res.render('cart', { state, head });
 });
 
-// checkout route - a starting point for your checkout form
+// checkout route
 app.get('/checkout', (req, res) => {
-  const state = { cart: true };
+  const state = { Checkout: true };
   const head = { title: 'Checkout' };
   res.render('checkout', { state, head });
 });
@@ -100,7 +101,18 @@ app.get('/about', (req, res) => {
   res.render('about', { state, head });
   console.log('about');
 });
-
+// login route
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Login - Tool Hub Pro' };
+  res.render('login', { state, head });
+});
+// register route
+app.get('/register', (req, res) => {
+  const state = { register: true };
+  const head = { title: 'Register - Tool Hub Pro' };
+  res.render('register', { state, head });
+});
 
 // sends the product list as JSON so cart.js can look up
 // names, prices and images for the ids stored in the cart
@@ -113,6 +125,7 @@ app.use(express.static('public', {
   maxAge: '1y',      // Cache-Control: public, max-age=31536000
   immutable: true    // tells the browser not to revalidate, even on reload
 }));
+
 
 // home page route products
 app.get('/', (req, res) => {

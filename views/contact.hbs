@@ -1,10 +1,98 @@
 <main>
     <section class="about-hero">
-    <h2>🔧 Premium Construction Tools</h2>
-    <p>Professional grade equipment for every job</p>
-</section>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+        <h2>Contact Us</h2>
+        <p>Questions about our tools, trade accounts, or site delivery? Fill out the form below.</p>
+    </section>
 
-        </p>
+    <form id="contact-form" action="#" method="post">
+        <!-- Floating Label Input Box -->
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="name" name="name" placeholder="Full Name" aria-describedby="nameHelp" required>
+            <label for="name">Full Name:</label>
+            <p class="form-text" id="nameHelp">Please enter your full name or trade company contact name.</p>
+        </div>
+
+        <!-- Email Input -->
+        <div class="mb-3">
+            <label for="email" class="form-label">Email Address:</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+
+        <!-- Text Area -->
+        <div class="mb-3">
+            <label for="comments" class="form-label">Message / Tool Inquiry:</label>
+            <textarea class="form-control" id="comments" name="comments" rows="4" cols="40" required></textarea>
+        </div>
+
+        <!-- Checkboxes -->
+        <fieldset class="mb-3">
+            <legend>Additional Services</legend>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="siteDelivery" name="extras" value="Site Delivery">
+                <label class="form-check-label" for="siteDelivery">Next-Day Site Delivery</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="bulkQuote" name="extras" value="Bulk Quote">
+                <label class="form-check-label" for="bulkQuote">Trade / Bulk Order Quote</label>
+            </div>
+        </fieldset>
+
+        <!-- Radio Buttons -->
+        <fieldset class="mb-3">
+            <legend>Customer Type</legend>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" id="diy" name="customerType" value="DIY" checked>
+                <label class="form-check-label" for="diy">Home / DIY User</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" id="contractor" name="customerType" value="Contractor">
+                <label class="form-check-label" for="contractor">Professional Contractor</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" id="company" name="customerType" value="Company">
+                <label class="form-check-label" for="company">Construction Company</label>
+            </div>
+        </fieldset>
+
+        <!-- Select -->
+        <div class="mb-3">
+            <label for="county" class="form-label">Delivery County:</label>
+            <select class="form-select" id="county" name="county">
+                <option value="">Choose a county</option>
+                <option value="sligo">Sligo</option>
+                <option value="galway">Galway</option>
+                <option value="cork">Cork</option>
+                <option value="dublin">Dublin</option>
+            </select>
+        </div>
+
+        <!-- Multiple Select -->
+        <div class="mb-3">
+            <label for="categories" class="form-label">Tool Categories of Interest (hold Ctrl/Cmd to select multiple):</label>
+            <select class="form-select" id="categories" name="categories" multiple size="4">
+                <option value="power-tools">Power Tools &amp; Drills</option>
+                <option value="hand-tools">Hand Tools</option>
+                <option value="safety-gear">Safety Gear &amp; PPE</option>
+                <option value="measuring">Measuring &amp; Laser Levels</option>
+            </select>
+        </div>
+        <input type="submit" class="btn btn-primary" value="Send Message">
+    </form>
+    <!-- Confirmation Message -->
+    <div id="contact-done" class="checkout-box" hidden>
+        <h3>Message Sent!</h3>
+        <p>Thank you for contacting our tool store. We will get back to you shortly.</p>
+        <a href="/shop" class="btn-back">Back to Shop</a>
+    </div>
 </main>
+
+<script>
+    const contactForm = document.getElementById('contact-form');
+    const contactDone = document.getElementById('contact-done');
+
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactForm.hidden = true;
+        contactDone.hidden = false;
+    });
+</script>
